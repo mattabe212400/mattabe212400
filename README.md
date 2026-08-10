@@ -13,7 +13,7 @@ Most of what I build sits at the intersection of business, data, and technology.
 
 # What I'm Building
 
-## OpsCore — Operations Management Platform
+## ATO Executive System — Operations Management Platform
 
 **Role-based operations platform built to solve a real organizational problem**
 
@@ -21,7 +21,7 @@ As Vice President of a 160+ member fraternity, I repeatedly encountered the same
 
 Rather than accepting those inefficiencies, I built a solution.
 
-OpsCore is an operations management platform designed to replace disconnected spreadsheets, manual workflows, and fragmented systems with a single source of truth. The platform is currently deployed and actively used by the organization, making it the most impactful project I've worked on.
+ATO Executive System is an operations management platform designed to replace disconnected spreadsheets, manual workflows, and fragmented systems with a single source of truth. The platform is currently deployed and actively used by the organization, making it the most impactful project I've worked on.
 
 ### Impact
 
@@ -44,6 +44,7 @@ OpsCore is an operations management platform designed to replace disconnected sp
 * Firebase Authentication and Firestore with real-time multi-user synchronization
 
 **Tech Stack:** JavaScript · Firebase · Firestore · HTML/CSS · Vercel
+
 
 ---
 
