@@ -70,7 +70,7 @@ I used Claude Code for AI-assisted implementation, focusing my work on requireme
 
 **Public Demo:** A separate browser-only application with 36 fictional alumni and local email templates. No sign-in, private directory, or live AI integration is included.
 
-**[Explore the Public Demo Repository](https://github.com/mattabe212400/OtisAI)**
+**[Explore the Repository](https://github.com/mattabe212400/OtisAI)** · **[Try the Demo](https://otisai.vercel.app/)**
 
 ---
 
@@ -92,6 +92,8 @@ I developed the project to practice the complete analytics workflow: collect dat
 - Five dashboards covering franchise performance, player production, roster investment, and league benchmarking
 
 **Built With:** Python · pandas · requests · SQLite · SQL · Power BI · DAX · nflverse
+
+**[Explore the Repository](https://github.com/mattabe212400/Bearlytics)** · **[View Live Dashboard](https://app.powerbi.com/view?r=eyJrIjoiZDhjMzEwMTYtZjFmMC00NTE0LWIxNDgtZjdiNmUxMDU0YzMwIiwidCI6IjAzNDdkODlhLTAxNzQtNGRkMy1hZGViLTMzMzljODljMzVmNSIsImMiOjN9)**
 
 ---
 
