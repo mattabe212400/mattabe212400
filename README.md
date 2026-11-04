@@ -129,13 +129,7 @@ The project sections describe the technologies used in each application. The ski
 
 ---
 
-## What's Next
 
-With my Spring 2027 internship secured and a Summer 2027 IT internship at Land O’Lakes ahead, I’m focused on strengthening the technical and business skills I’ll bring to a professional technology team.
-
-I’m continuing to improve my projects, deepen my understanding of the systems behind them, and gain experience translating business needs into reliable tools.
-
----
 
 ## Connect
 
