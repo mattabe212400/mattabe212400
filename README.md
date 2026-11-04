@@ -5,120 +5,118 @@
 
 I build technology, analytics, and AI solutions that help organizations operate more efficiently and make better decisions.
 
-I'm interested in taking practical business problems—from disconnected spreadsheets to underused data—and turning them into tools people can actually use. My projects combine systems analysis, software development, analytics, and AI to improve how organizations manage information and get work done.
+My projects start with practical problems: disconnected spreadsheets, repetitive reporting, or useful information that is difficult to act on. I enjoy understanding the workflow, defining requirements, and turning an idea into something people can use.
+
+I use AI-assisted development alongside analytics and business technology tools. My focus is on connecting the problem, the product, and the people using it.
 
 ---
 
-# What I'm Building
+## Featured Projects
 
-## ATO Executive System — Operations Management Platform
+### ATO Executive System — Operations Management Platform
 
-**A deployed operations platform serving a 160+ member organization**
+**A deployed platform supporting a 160+ member organization**
 
-As Vice President of my fraternity, I encountered attendance spreadsheets, scattered recruitment information, inconsistent reporting, and officer transitions that depended on institutional memory.
+As Vice President of my fraternity, I encountered scattered attendance records, fragmented recruitment information, inconsistent reporting, and officer transitions that depended on institutional memory.
 
-I built ATO Executive System to bring those workflows into one role-based platform. It is deployed and actively used as the organization's system of record.
+I developed ATO Executive System to bring those workflows into one role-based platform. It is actively used as the organization’s system of record.
 
-### Impact
+#### Impact
 
 - Consolidated eight disconnected operational workflows into a platform used by 160+ members
 - Eliminated roughly six hours per month of manual reconciliation
 - Reduced weekly reporting preparation from about two hours to under ten minutes
-- Translated requirements from 10+ officer roles into role-based access and workflows
-- Centralized operational information and role-specific transition documentation
+- Translated requirements from 10+ officer roles into permissions and workflows
+- Centralized operational information and officer transition documentation
 
-### Highlights
+#### Key Features
 
-- 27 operational modules covering attendance, finance, recruitment, academics, judicial cases, and more
+- 27 modules covering attendance, finance, recruitment, academics, judicial cases, and other chapter operations
 - Attendance tracking connected to accountability and finance workflows
 - Recruitment CRM with pipeline tracking and bid scoring
 - Financial management for dues, fines, payment plans, expenses, and budgets
 - Executive dashboards and a weighted Chapter Health Score
-- Officer transition documentation and structured meeting notes
-- Firebase Authentication, Firestore synchronization, and security rules
-- Public portfolio demo with fictional data and an interactive role switcher
+- Firebase authentication, real-time data synchronization, and access controls
+- Public demo with fictional data and an interactive role switcher
 
-**Tech Stack:** JavaScript · HTML/CSS · Firebase Authentication · Cloud Firestore · Vercel · Git/GitHub
+**Built With:** JavaScript · HTML/CSS · Firebase Authentication · Cloud Firestore · Vercel · Git/GitHub
 
 **[Explore the Repository](https://github.com/mattabe212400/OpsCore)** · **[Try the Demo](https://demo.atoexec.com)**
 
 ---
 
-## Otis AI — Alumni Networking & Outreach
+### Otis AI — Alumni Networking & Outreach
 
-**A networking application that turns an alumni directory into relevant connections and personalized outreach drafts**
+**Turning an alumni directory into relevant connections and editable outreach drafts**
 
-Alumni directories contain useful connections, but students still have to identify relevant people, compare their backgrounds, and decide how to start a conversation.
+An alumni directory can contain valuable connections, but students still need to identify relevant people, understand why they might be a good contact, and decide what to say.
 
-I built Otis to connect those steps in one workflow: enter career preferences, review ranked alumni, understand the matching evidence, and prepare an editable first email.
+I developed Otis to connect those steps: enter career preferences, review ranked alumni, inspect the matching evidence, and prepare a first outreach email.
 
-The private chapter application combines authenticated directory access with Gemini-assisted drafting. The public portfolio demo uses fictional alumni and browser-based templates so visitors can explore the experience without an account or API keys.
+I used Claude Code for AI-assisted implementation, focusing my work on requirements, workflow and design decisions, configuration, and application testing.
 
-### Highlights
+#### Key Features
 
 - Weighted matching across company, industry, and city preferences
-- Transparent “Why this match?” explanations with exact, related, and possible-match labels
-- Company and location normalization to handle inconsistent directory text
-- Firebase email/password authentication and password reset
-- Server-side session verification and active membership checks through Firebase Admin
-- Firestore membership records protected from browser access
-- Private CSV processing on the server after authorization
-- Google Gemini API integration through `@google/genai` for assisted drafting and industry suggestions
-- Limited AI inputs, server-filled directory facts, and template fallback when Gemini is unavailable
-- Editable email composer with regeneration confirmation, copy controls, and draft isolation
-- Separate static portfolio demo with 36 fictional alumni and no production integrations
+- “Why this match?” explanations distinguishing exact, related, and possible matches
+- Normalization of inconsistent company and location text
+- Firebase email/password sign-in, password reset, and active membership checks
+- Server-side access to the private alumni directory after authorization
+- Google Gemini API integration for assisted drafting and industry suggestions
+- Limited AI inputs and a template fallback when Gemini is unavailable
+- Editable drafts with regeneration confirmation, copy controls, and separate drafts for each search and alumnus
 
-**Built With:** Next.js · React · TypeScript · Tailwind CSS · Firebase · Google Gemini API
+**Built With:** Next.js · React · TypeScript · Tailwind CSS · Firebase Authentication · Cloud Firestore · Firebase Admin SDK · Google Gemini API
 
-**Development Approach:** Built with Claude Code through AI-assisted development, with my focus on defining requirements, directing the workflow and design, and testing the application.
-
-**Public Demo:** A standalone version using fictional alumni and local email templates, with no sign-in or live AI integration.
+**Public Demo:** A separate browser-only application with 36 fictional alumni and local email templates. No sign-in, private directory, or live AI integration is included.
 
 **[Explore the Public Demo Repository](https://github.com/mattabe212400/OtisAI)**
 
 ---
 
-## Bearlytics — Chicago Bears Business Intelligence Platform
+### Bearlytics — Chicago Bears Business Intelligence Platform
 
-**An end-to-end analytics project covering ten NFL seasons, from raw data to executive reporting**
+**Ten NFL seasons transformed into executive-level reporting**
 
 Bearlytics applies business intelligence principles to Chicago Bears performance and roster investment across the 2016–2025 seasons.
 
-I built the project to practice the complete analytics workflow: collect data, validate it, model it in SQL, define business metrics, and communicate findings through interactive dashboards.
+I developed the project to practice the complete analytics workflow: collect data, validate it, model it in SQL, define business metrics, and communicate findings through interactive dashboards.
 
-### What I Built
+#### Key Features
 
 - Python ETL pipeline collecting and transforming nflverse data across ten seasons
 - Automated validation covering 1,846 records with zero final data-quality errors
 - Nine-table SQLite star schema designed for analytical reporting
 - 15 business-focused SQL queries and seven reusable reporting views
 - Power BI semantic model with 30+ DAX measures
-- Five interactive dashboards covering franchise performance, player production, roster investment, and league benchmarking
+- Five dashboards covering franchise performance, player production, roster investment, and league benchmarking
 
-**Tech Stack:** Python · pandas · requests · SQLite · SQL · Power BI · DAX · nflverse
+**Built With:** Python · pandas · requests · SQLite · SQL · Power BI · DAX · nflverse
 
 ---
 
-# Leadership & Organizational Experience
+## Leadership & Organizational Experience
 
 I serve as **Vice President and Head of the Judicial Board** for a 160+ member organization.
 
-My responsibilities include internal operations, executive coordination, accountability processes, and reporting. Working with officers, committees, and members has shaped how I approach technology: understand the workflow, gather requirements from the people doing the work, and build something that makes their responsibilities easier to manage.
+My responsibilities include internal operations, executive coordination, accountability processes, and reporting. Working with officers, committees, and members has shaped how I approach technology: understand the process, gather requirements, and build a system that makes the work easier to manage.
 
 ### Leadership Highlights
 
 - Oversee internal operations across five committees
 - Lead a nine-member Judicial Board
 - Coordinate officer deliverables and follow-up using KPI dashboards
-- Developed and deployed a chapter-wide operations platform
+- Led the development and rollout of a chapter-wide operations platform
 - Standardized judicial documentation and case tracking
 - Previously coordinated a 110-page chapter report that helped secure the ATO True Merit Award
 
-These experiences connect my technical projects to requirements gathering, stakeholder management, process improvement, and implementation.
+This experience gives me opportunities to apply requirements gathering, stakeholder management, process improvement, and project implementation outside the classroom.
 
 ---
 
-# Technologies & Skills
+## Technologies & Skills
+
+The project sections describe the technologies used in each application. The skills below reflect the areas I emphasize in my coursework, resume, and professional development.
 
 | Area | Technologies & Practices |
 |---|---|
@@ -126,20 +124,19 @@ These experiences connect my technical projects to requirements gathering, stake
 | **Development** | JavaScript, HTML/CSS, Python, Firebase / Firestore, Vercel, Git/GitHub, role-based access control |
 | **AI & Automation** | AI-assisted development, Microsoft Copilot, Azure AI, prompt engineering, workflow automation |
 | **Business Technology** | Systems analysis & design, requirements gathering, process improvement, stakeholder management |
----
-
-# What's Next
-
-With my Spring 2027 internship secured and a Summer 2027 IT internship at Land O’Lakes ahead, I'm focused on strengthening the skills I'll bring into a professional technology team.
-
-I'm continuing to improve my projects, deepen my knowledge of AI and analytics, and build experience translating business needs into reliable systems.
-
-This GitHub documents what I'm building, what I'm learning, and how I'm applying technology to practical organizational problems.
 
 ---
 
-# Connect
+## What's Next
 
-I'm interested in conversations about business technology, analytics, applied AI, product development, and operational improvement.
+With my Spring 2027 internship secured and a Summer 2027 IT internship at Land O’Lakes ahead, I’m focused on strengthening the technical and business skills I’ll bring to a professional technology team.
+
+I’m continuing to improve my projects, deepen my understanding of the systems behind them, and gain experience translating business needs into reliable tools.
+
+---
+
+## Connect
+
+I’m interested in connecting with people working in business technology, analytics, applied AI, product development, and operational improvement.
 
 **[LinkedIn](https://www.linkedin.com/in/mabe2124/)** · **[GitHub](https://github.com/mattabe212400)**
