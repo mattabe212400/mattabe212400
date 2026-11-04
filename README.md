@@ -1,13 +1,11 @@
 # Hi, I'm Matt Abraham
 
-**Management Information Systems @ Iowa State University**
-**Minor in Applied Artificial Intelligence & Data Science**
+**Management Information Systems @ Iowa State University**  
+**Minors in Applied Artificial Intelligence & Data Science**
 
 I build technology, analytics, and AI solutions that help organizations operate more efficiently and make better decisions.
 
-I'm passionate about solving real operational problems through technology. Whether it's replacing manual processes with software, building analytics platforms that transform raw data into actionable insights, or experimenting with AI-powered tools, I enjoy taking an idea from "there has to be a better way" to something people can actually use.
-
-Most of what I build sits at the intersection of business, data, and technology. My interests include operations, business analytics, AI, product development, and the systems that help organizations run more effectively.
+I'm interested in taking practical business problems—from disconnected spreadsheets to underused data—and turning them into tools people can actually use. My projects combine systems analysis, software development, analytics, and AI to improve how organizations manage information and get work done.
 
 ---
 
@@ -15,142 +13,136 @@ Most of what I build sits at the intersection of business, data, and technology.
 
 ## ATO Executive System — Operations Management Platform
 
-**Role-based operations platform built to solve a real organizational problem**
+**A deployed operations platform serving a 160+ member organization**
 
-As Vice President of a 160+ member fraternity, I repeatedly encountered the same challenges: attendance was tracked in spreadsheets, recruitment information was scattered across multiple tools, officer transitions depended on institutional memory, and there was no centralized way to manage operations.
+As Vice President of my fraternity, I encountered attendance spreadsheets, scattered recruitment information, inconsistent reporting, and officer transitions that depended on institutional memory.
 
-Rather than accepting those inefficiencies, I built a solution.
-
-ATO Executive System is an operations management platform designed to replace disconnected spreadsheets, manual workflows, and fragmented systems with a single source of truth. The platform is currently deployed and actively used by the organization, making it the most impactful project I've worked on.
+I built ATO Executive System to bring those workflows into one role-based platform. It is deployed and actively used as the organization's system of record.
 
 ### Impact
 
-* Consolidated 8+ operational processes into a centralized platform used by a 160+ member organization
-* Replaced spreadsheet-based attendance tracking with automated reporting and accountability workflows
-* Created a centralized system for recruitment, finance, academics, judicial operations, and officer transitions
-* Improved executive visibility through real-time dashboards and organization-wide reporting
-* Reduced reliance on institutional knowledge by documenting processes and role-specific responsibilities
+- Consolidated eight disconnected operational workflows into a platform used by 160+ members
+- Eliminated roughly six hours per month of manual reconciliation
+- Reduced weekly reporting preparation from about two hours to under ten minutes
+- Translated requirements from 10+ officer roles into role-based access and workflows
+- Centralized operational information and role-specific transition documentation
 
 ### Highlights
 
-* Role-based permissions across 20+ operational modules
-* Real-time attendance tracking, event management, and accountability reporting
-* Finance management for dues, fines, payment plans, and budgets
-* Judicial board case management workflows
-* Meeting notes with structured officer reports and action items
-* Recruitment CRM with pipeline tracking and bid scoring
-* Officer transition hub with role-by-role documentation
-* Analytics dashboards measuring engagement, participation, and organizational health
-* Firebase Authentication and Firestore with real-time multi-user synchronization
+- 27 operational modules covering attendance, finance, recruitment, academics, judicial cases, and more
+- Attendance tracking connected to accountability and finance workflows
+- Recruitment CRM with pipeline tracking and bid scoring
+- Financial management for dues, fines, payment plans, expenses, and budgets
+- Executive dashboards and a weighted Chapter Health Score
+- Officer transition documentation and structured meeting notes
+- Firebase Authentication, Firestore synchronization, and security rules
+- Public portfolio demo with fictional data and an interactive role switcher
 
-**Tech Stack:** JavaScript · Firebase · Firestore · HTML/CSS · Vercel
+**Tech Stack:** JavaScript · HTML/CSS · Firebase Authentication · Cloud Firestore · Vercel · Git/GitHub
 
+**[Explore the Repository](https://github.com/mattabe212400/OpsCore)** · **[Try the Demo](https://demo.atoexec.com)**
 
 ---
 
-## IronSync — AI Fitness Agent
+## Otis AI — Alumni Networking & Outreach
 
-**AI-powered fitness platform with personalized workout generation and intelligent coaching**
+**A networking application that turns an alumni directory into relevant connections and personalized outreach drafts**
 
-Finding a training program that actually fits an individual's goals, schedule, experience level, and available equipment is more difficult than it should be.
+Alumni directories contain useful connections, but students still have to identify relevant people, compare their backgrounds, and decide how to start a conversation.
 
-IronSync generates personalized training programs using Gemini AI and provides an intelligent coaching interface that allows users to modify workouts, swap exercises, adjust for recovery, and plan progression without rebuilding their entire program.
+I built Otis to connect those steps in one workflow: enter career preferences, review ranked alumni, understand the matching evidence, and prepare an editable first email.
 
-The project was designed to explore how AI agents can create more personalized user experiences by combining workout generation, coaching, progress tracking, and long-term training adaptation into a single platform.
+The private chapter application combines authenticated directory access with Gemini-assisted drafting. The public portfolio demo uses fictional alumni and browser-based templates so visitors can explore the experience without an account or API keys.
 
 ### Highlights
 
-* Google Authentication through Firebase with user-specific data isolation
-* Gemini 2.5 Flash generates personalized weekly training plans from a guided intake process
-* Multi-agent coaching system for workout modifications, exercise substitutions, recovery planning, and progression guidance
-* Workout tracking with streak monitoring and activity analytics
-* Progress dashboard with muscle volume tracking, split balance analysis, and training history
-* Mobile-responsive interface with adaptive layouts and navigation
-* Full-stack deployment with React frontend and Node/Express AI backend
+- Weighted matching across company, industry, and city preferences
+- Transparent “Why this match?” explanations with exact, related, and possible-match labels
+- Company and location normalization to handle inconsistent directory text
+- Firebase email/password authentication and password reset
+- Server-side session verification and active membership checks through Firebase Admin
+- Firestore membership records protected from browser access
+- Private CSV processing on the server after authorization
+- Google Gemini API integration through `@google/genai` for assisted drafting and industry suggestions
+- Limited AI inputs, server-filled directory facts, and template fallback when Gemini is unavailable
+- Editable email composer with regeneration confirmation, copy controls, and draft isolation
+- Separate static portfolio demo with 36 fictional alumni and no production integrations
 
-**Tech Stack:** React · Vite · Node.js · Express · Firebase Auth · Firestore · Gemini AI · Tailwind CSS · Vercel · Render
+**Private Application:** Next.js 16 · React 19 · TypeScript · Tailwind CSS v4 · Node.js · Firebase Authentication · Cloud Firestore · Firebase Admin SDK · Google Gemini API · `@google/genai`
+
+**Public Demo:** Next.js Static Export · React · TypeScript · Tailwind CSS · Vitest · Browser-Based Matching · Local Email Templates
+
+**[Explore the Public Demo Repository](https://github.com/mattabe212400/OtisAI)**
 
 ---
 
 ## Bearlytics — Chicago Bears Business Intelligence Platform
 
-**End-to-end analytics project covering 10 NFL seasons (2016–2025)**
+**An end-to-end analytics project covering ten NFL seasons, from raw data to executive reporting**
 
-Organizations generate massive amounts of data, but data only creates value when it supports decision making.
+Bearlytics applies business intelligence principles to Chicago Bears performance and roster investment across the 2016–2025 seasons.
 
-Bearlytics applies business intelligence principles to ten seasons of Chicago Bears football data, treating the organization as a business and transforming raw data into executive-level reporting. The project was designed to simulate how organizations leverage data warehouses, analytics platforms, and dashboards to support strategic decisions.
+I built the project to practice the complete analytics workflow: collect data, validate it, model it in SQL, define business metrics, and communicate findings through interactive dashboards.
 
 ### What I Built
 
-* Python ETL pipeline ingesting and transforming nflverse data across ten seasons
-* Automated validation process covering 1,846 records with zero final errors
-* 9-table SQLite star schema designed for analytical reporting
-* 15 business-focused SQL queries and 7 reusable reporting views
-* Power BI semantic model containing 30+ DAX measures
-* Five executive dashboards covering team performance, player analytics, roster investment, and league benchmarking
+- Python ETL pipeline collecting and transforming nflverse data across ten seasons
+- Automated validation covering 1,846 records with zero final data-quality errors
+- Nine-table SQLite star schema designed for analytical reporting
+- 15 business-focused SQL queries and seven reusable reporting views
+- Power BI semantic model with 30+ DAX measures
+- Five interactive dashboards covering franchise performance, player production, roster investment, and league benchmarking
 
-**Tech Stack:** Python · pandas · SQLite · SQL · Power BI · DAX · nflverse
+**Tech Stack:** Python · pandas · requests · SQLite · SQL · Power BI · DAX · nflverse
 
 ---
 
 # Leadership & Organizational Experience
 
-Beyond academics and projects, I serve as **Vice President and Chair of the Judicial Board** for a 160+ member organization.
+I serve as **Vice President and Head of the Judicial Board** for a 160+ member organization.
 
-In that role, I oversee internal operations, accountability systems, executive coordination, reporting processes, and organizational initiatives. Working closely with officers, committees, and members has given me firsthand experience with the challenges organizations face when managing information, processes, and people at scale.
-
-Many of the ideas behind OpsCore originated from problems I encountered in this role.
+My responsibilities include internal operations, executive coordination, accountability processes, and reporting. Working with officers, committees, and members has shaped how I approach technology: understand the workflow, gather requirements from the people doing the work, and build something that makes their responsibilities easier to manage.
 
 ### Leadership Highlights
 
-* Vice President of a 160+ member organization
-* Led the development and deployment of a chapter-wide operations platform
-* Directed accountability and judicial processes
-* Coordinated executive reporting and organizational initiatives
-* Managed projects involving multiple officers, committees, and stakeholders
-* Implemented systems focused on operational efficiency, transparency, and accountability
+- Oversee internal operations across five committees
+- Lead a nine-member Judicial Board
+- Coordinate officer deliverables and follow-up using KPI dashboards
+- Developed and deployed a chapter-wide operations platform
+- Standardized judicial documentation and case tracking
+- Previously coordinated a 110-page chapter report that helped secure the ATO True Merit Award
 
-This experience taught me that successful technology projects are not just about writing code—they're about understanding people, improving processes, and building systems that make someone's job easier.
+These experiences connect my technical projects to requirements gathering, stakeholder management, process improvement, and implementation.
 
 ---
 
-# Technologies
+# Technologies & Skills
 
-### Analytics
-
-Power BI • Excel • SQL • DAX • pandas
-
-### Development
-
-JavaScript • Python • HTML/CSS • React • Node.js • Express
-
-### Cloud & Data
-
-Firebase • Firestore • Azure AI • Vercel • Render
-
-### Tools
-
-Git/GitHub • FastAPI • Chart.js
+| Area | Technologies & Practices |
+|---|---|
+| **Analytics & BI** | Power BI, DAX, Excel, SQL, pandas, nflverse |
+| **Data Engineering** | Python, requests, ETL, data validation, dimensional modeling |
+| **Databases** | SQLite, MySQL, Cloud Firestore |
+| **Frontend Development** | JavaScript, TypeScript, React, Next.js, HTML, CSS, Tailwind CSS |
+| **Backend & Authentication** | Node.js, Next.js API routes, Firebase Authentication, Firebase Admin SDK, server-side sessions |
+| **AI & Automation** | Google Gemini API, `@google/genai`, prompt engineering, AI-assisted development, Microsoft Copilot, Azure AI |
+| **Testing & Delivery** | Vitest, Git, GitHub, Vercel, static-site builds |
+| **Business Technology** | Systems analysis, requirements gathering, process improvement, stakeholder management, role-based access control |
 
 ---
 
 # What's Next
 
-I'm continuing to expand these projects while exploring AI, analytics, operations, and modern software development.
+With my Spring 2027 internship secured and a Summer 2027 IT internship at Land O’Lakes ahead, I'm focused on strengthening the skills I'll bring into a professional technology team.
 
-This GitHub serves as a record of what I'm building, what I'm learning, and how I'm applying technology to solve real-world business problems.
+I'm continuing to improve my projects, deepen my knowledge of AI and analytics, and build experience translating business needs into reliable systems.
+
+This GitHub documents what I'm building, what I'm learning, and how I'm applying technology to practical organizational problems.
 
 ---
 
-# Currently Seeking
+# Connect
 
-**Summer 2027 internships in:**
+I'm interested in conversations about business technology, analytics, applied AI, product development, and operational improvement.
 
-* Management Information Systems
-* Business Analytics
-* Technology Consulting
-* IT & Operations
-* Product & Business Analysis
-* Systems & Process Improvement
-
-Always interested in connecting with professionals, students, and builders who are passionate about technology, analytics, and operational excellence.
+**[LinkedIn](https://www.linkedin.com/in/mabe2124/)** · **[GitHub](https://github.com/mattabe212400)**
