@@ -68,9 +68,11 @@ The private chapter application combines authenticated directory access with Gem
 - Editable email composer with regeneration confirmation, copy controls, and draft isolation
 - Separate static portfolio demo with 36 fictional alumni and no production integrations
 
-**Private Application:** Next.js 16 · React 19 · TypeScript · Tailwind CSS v4 · Node.js · Firebase Authentication · Cloud Firestore · Firebase Admin SDK · Google Gemini API · `@google/genai`
+**Built With:** Next.js · React · TypeScript · Tailwind CSS · Firebase · Google Gemini API
 
-**Public Demo:** Next.js Static Export · React · TypeScript · Tailwind CSS · Vitest · Browser-Based Matching · Local Email Templates
+**Development Approach:** Built with Claude Code through AI-assisted development, with my focus on defining requirements, directing the workflow and design, and testing the application.
+
+**Public Demo:** A standalone version using fictional alumni and local email templates, with no sign-in or live AI integration.
 
 **[Explore the Public Demo Repository](https://github.com/mattabe212400/OtisAI)**
 
@@ -120,15 +122,10 @@ These experiences connect my technical projects to requirements gathering, stake
 
 | Area | Technologies & Practices |
 |---|---|
-| **Analytics & BI** | Power BI, DAX, Excel, SQL, pandas, nflverse |
-| **Data Engineering** | Python, requests, ETL, data validation, dimensional modeling |
-| **Databases** | SQLite, MySQL, Cloud Firestore |
-| **Frontend Development** | JavaScript, TypeScript, React, Next.js, HTML, CSS, Tailwind CSS |
-| **Backend & Authentication** | Node.js, Next.js API routes, Firebase Authentication, Firebase Admin SDK, server-side sessions |
-| **AI & Automation** | Google Gemini API, `@google/genai`, prompt engineering, AI-assisted development, Microsoft Copilot, Azure AI |
-| **Testing & Delivery** | Vitest, Git, GitHub, Vercel, static-site builds |
-| **Business Technology** | Systems analysis, requirements gathering, process improvement, stakeholder management, role-based access control |
-
+| **Data & Analytics** | Power BI, DAX, SQL, MySQL, Python (pandas), ETL, dimensional modeling, Excel |
+| **Development** | JavaScript, HTML/CSS, Python, Firebase / Firestore, Vercel, Git/GitHub, role-based access control |
+| **AI & Automation** | AI-assisted development, Microsoft Copilot, Azure AI, prompt engineering, workflow automation |
+| **Business Technology** | Systems analysis & design, requirements gathering, process improvement, stakeholder management |
 ---
 
 # What's Next
