@@ -45,35 +45,6 @@ I developed ATO Executive System to bring those workflows into one role-based pl
 
 ---
 
-### Otis AI — Alumni Networking & Outreach
-
-**Turning an alumni directory into relevant connections and editable outreach drafts**
-
-An alumni directory can contain valuable connections, but students still need to identify relevant people, understand why they might be a good contact, and decide what to say.
-
-I developed Otis to connect those steps: enter career preferences, review ranked alumni, inspect the matching evidence, and prepare a first outreach email.
-
-I used Claude Code for AI-assisted implementation, focusing my work on requirements, workflow and design decisions, configuration, and application testing.
-
-#### Key Features
-
-- Weighted matching across company, industry, and city preferences
-- “Why this match?” explanations distinguishing exact, related, and possible matches
-- Normalization of inconsistent company and location text
-- Firebase email/password sign-in, password reset, and active membership checks
-- Server-side access to the private alumni directory after authorization
-- Google Gemini API integration for assisted drafting and industry suggestions
-- Limited AI inputs and a template fallback when Gemini is unavailable
-- Editable drafts with regeneration confirmation, copy controls, and separate drafts for each search and alumnus
-
-**Built With:** Next.js · React · TypeScript · Tailwind CSS · Firebase Authentication · Cloud Firestore · Firebase Admin SDK · Google Gemini API
-
-**Public Demo:** A separate browser-only application with 36 fictional alumni and local email templates. No sign-in, private directory, or live AI integration is included.
-
-**[Explore the Repository](https://github.com/mattabe212400/OtisAI)** · **[Try the Demo](https://otisai.vercel.app/)**
-
----
-
 ### Bearlytics — Chicago Bears Business Intelligence Platform
 
 **Ten NFL seasons transformed into executive-level reporting**
@@ -128,8 +99,6 @@ The project sections describe the technologies used in each application. The ski
 | **Business Technology** | Systems analysis & design, requirements gathering, process improvement, stakeholder management |
 
 ---
-
-
 
 ## Connect
 
