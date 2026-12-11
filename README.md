@@ -13,7 +13,7 @@ I use AI-assisted development alongside analytics and business technology tools.
 
 ## Featured Projects
 
-### ATO Executive System — Operations Management Platform
+### ATO Executive System - Operations Management Platform
 
 **A deployed platform supporting a 160+ member organization**
 
@@ -45,7 +45,7 @@ I developed ATO Executive System to bring those workflows into one role-based pl
 
 ---
 
-### Bearlytics — Chicago Bears Business Intelligence Platform
+### Bearlytics - Chicago Bears Business Intelligence Platform
 
 **Ten NFL seasons transformed into executive-level reporting**
 
@@ -68,7 +68,7 @@ I developed the project to practice the complete analytics workflow: collect dat
 
 ---
 
-### IT Ticket Assistant — AI-Assisted Support Routing
+### IT Ticket Assistant - AI-Assisted Support Routing
 
 **AI 2010 individual project · A support-routing prototype evaluated against keyword rules**
 
@@ -86,7 +86,7 @@ I built an n8n and Gemini workflow that reads public Microsoft Q&A support quest
 
 ---
 
-### Predict the Play — NFL Run vs. Pass Prediction
+### Predict the Play - NFL Run vs. Pass Prediction
 
 **DS 2010 team project with Keenan Schroeder · Predicting plays from pre-snap information**
 
