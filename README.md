@@ -131,7 +131,7 @@ The project sections describe the technologies used in each application. The ski
 | --- | --- |
 | **Data & Analytics** | Power BI, DAX, SQL, MySQL, Python (pandas), ETL, dimensional modeling, Excel, scikit-learn |
 | **Development** | JavaScript, HTML/CSS, Python, Firebase / Firestore, Vercel, Git/GitHub, role-based access control |
-| **AI & Automation** | Gemini, n8n, AI-assisted development, Microsoft Copilot, Azure AI, prompt engineering, workflow automation |
+| **AI & Automation** | Gemini, n8n, AI-assisted development, Microsoft Copilot, Azure AI, workflow automation |
 | **Business Technology** | Systems analysis & design, requirements gathering, process improvement, stakeholder management |
 
 ---
