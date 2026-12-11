@@ -68,6 +68,42 @@ I developed the project to practice the complete analytics workflow: collect dat
 
 ---
 
+### IT Ticket Assistant — AI-Assisted Support Routing
+
+**AI 2010 individual project · A support-routing prototype evaluated against keyword rules**
+
+I built an n8n and Gemini workflow that reads public Microsoft Q&A support questions, recommends an IT support team, and flags unclear requests for human review. I collected and labeled 60 questions, used 40 for development, and reserved 20 for a final comparison with a keyword-based workflow.
+
+#### Results
+
+- Correctly categorized 16 of 20 held-out questions (80%), compared with 12 of 20 (60%) for keyword rules
+- Sent 2 of 16 clear questions to unnecessary human review, compared with 6 of 16 for keyword rules
+- Flagged 2 of 4 questions expected to need human review, highlighting the need for staff oversight
+
+**Built With:** n8n · Gemini · Google Sheets · Python · Google Colab
+
+**[Explore the Repository](https://github.com/mattabe212400/IT-Ticket-Assistant)** · **[View the Poster](https://github.com/mattabe212400/IT-Ticket-Assistant/blob/main/docs/project_poster.pdf)**
+
+---
+
+### Predict the Play — NFL Run vs. Pass Prediction
+
+**DS 2010 team project with Keenan Schroeder · Predicting plays from pre-snap information**
+
+Using nflverse play-by-play data, we explored historical passing trends and compared five classification approaches. We kept plays from the same game together during training and testing, then evaluated whether our finished 2024 model held up on the 2025 season.
+
+#### Results
+
+- Tuned Random Forest reached 69.60% accuracy on 6,703 plays from 55 held-out 2024 games, versus a 55.33% always-pass baseline
+- Reached 69.21% accuracy on 32,813 plays from 2025 without retraining
+- Found that yards to go, time remaining, down, and score were among the most useful predictors
+
+**Built With:** Python · pandas · scikit-learn · nflverse · Matplotlib · Seaborn
+
+**[Explore the Repository](https://github.com/mattabe212400/Predict-the-Play)** · **[View the Notebook](https://github.com/mattabe212400/Predict-the-Play/blob/main/notebooks/predict_the_play.ipynb)**
+
+---
+
 ## Leadership & Organizational Experience
 
 I serve as **Vice President and Head of the Judicial Board** for a 160+ member organization.
@@ -92,10 +128,10 @@ This experience gives me opportunities to apply requirements gathering, stakehol
 The project sections describe the technologies used in each application. The skills below reflect the areas I emphasize in my coursework, resume, and professional development.
 
 | Area | Technologies & Practices |
-|---|---|
-| **Data & Analytics** | Power BI, DAX, SQL, MySQL, Python (pandas), ETL, dimensional modeling, Excel |
+| --- | --- |
+| **Data & Analytics** | Power BI, DAX, SQL, MySQL, Python (pandas), ETL, dimensional modeling, Excel, scikit-learn |
 | **Development** | JavaScript, HTML/CSS, Python, Firebase / Firestore, Vercel, Git/GitHub, role-based access control |
-| **AI & Automation** | AI-assisted development, Microsoft Copilot, Azure AI, prompt engineering, workflow automation |
+| **AI & Automation** | Gemini, n8n, AI-assisted development, Microsoft Copilot, Azure AI, prompt engineering, workflow automation |
 | **Business Technology** | Systems analysis & design, requirements gathering, process improvement, stakeholder management |
 
 ---
