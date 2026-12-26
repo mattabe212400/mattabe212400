@@ -41,7 +41,7 @@ I developed ATO Executive System to bring those workflows into one role-based pl
 
 **Built With:** JavaScript · HTML/CSS · Firebase Authentication · Cloud Firestore · Vercel · Git/GitHub
 
-**[Explore the Repository](https://github.com/mattabe212400/OpsCore)** · **[Try the Demo](https://demo.atoexec.com)**
+**[Explore the Repository](https://github.com/mattabe212400/ATO-Executive-System-Demo)** · **[Try the Demo](https://demo.atoexec.com)**
 
 ---
 
@@ -104,22 +104,41 @@ Using nflverse play-by-play data, we explored historical passing trends and comp
 
 ---
 
+### TapTrack - Sports Bar Sales Database
+
+**MIS 3200 group project · A MySQL database linking sales, events, and promotions**
+
+We designed a database for Stan Tap, a sports bar in Ames, Iowa, so a manager could see what sells, which customers come back, and what was sold during each event. As project lead, I oversaw the project, assigned roles, came up with the business questions behind the SQL, and did the writing. All of the data is made up for the class, and the bar does not use the database.
+
+#### Key Features
+
+- Seven linked tables covering customers, orders, menu items, events, and promotions
+- 10 SQL queries, each answering a question a manager could ask
+- Built-in rules that reject bad data, such as negative prices or a discount with no promotion
+- Sample data that tests real situations, including walk-in customers and cancelled orders
+
+**Built With:** MySQL · SQL · Data modeling
+
+**[Explore the Repository](https://github.com/mattabe212400/TapTrack)** · **[View the Poster](https://github.com/mattabe212400/TapTrack/blob/main/docs/project_poster.pdf)**
+
+---
+
 ## Leadership & Organizational Experience
 
-I serve as **Vice President and Head of the Judicial Board** for a 160+ member organization.
+I served as **Vice President and Head of the Judicial Board** for a 160+ member organization.
 
-My responsibilities include internal operations, executive coordination, accountability processes, and reporting. Working with officers, committees, and members has shaped how I approach technology: understand the process, gather requirements, and build a system that makes the work easier to manage.
+My responsibilities included internal operations, executive coordination, accountability processes, and reporting. Working with officers, committees, and members shaped how I approach technology: understand the process, gather requirements, and build a system that makes the work easier to manage.
 
 ### Leadership Highlights
 
-- Oversee internal operations across five committees
-- Lead a nine-member Judicial Board
-- Coordinate officer deliverables and follow-up using KPI dashboards
+- Oversaw internal operations across five committees
+- Led a nine-member Judicial Board
+- Coordinated officer deliverables and follow-up using KPI dashboards
 - Led the development and rollout of a chapter-wide operations platform
 - Standardized judicial documentation and case tracking
-- Previously coordinated a 110-page chapter report that helped secure the ATO True Merit Award
+- Coordinated a 110-page chapter report that helped secure the ATO True Merit Award
 
-This experience gives me opportunities to apply requirements gathering, stakeholder management, process improvement, and project implementation outside the classroom.
+This experience let me apply requirements gathering, stakeholder management, process improvement, and project implementation outside the classroom.
 
 ---
 
